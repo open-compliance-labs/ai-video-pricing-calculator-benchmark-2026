@@ -1,0 +1,7 @@
+model,provider,standalone_monthly_plan,vidle_credits_per_clip,vidle_starter_usd_per_clip,native_audio,source_published_date,verified_date,primary_source_url
+Veo 3.1 Fast,Google DeepMind,"Google AI Pro ($19.99/mo) / Ultra ($249.99/mo)",60,1.50,yes,2025-05-20,2026-12-10,https://cloud.google.com/vertex-ai/generative-ai/pricing
+Sora 2 I2V,OpenAI,"ChatGPT Plus ($20/mo) / Pro ($200/mo)",30,0.75,yes,2025-09-30,2026-12-10,https://openai.com/chatgpt/pricing/
+Kling 3.0 Standard,Kuaishou,"Kling Standard ($10/mo) / Pro ($37/mo)",165,4.12,yes,2025-11-15,2026-12-10,https://klingai.com/global/
+Runway Gen-4 Generate,Runway,"Runway Standard ($15/mo) / Pro ($35/mo)",36,0.90,no,2025-04-01,2026-12-10,https://runwayml.com/pricing
+Wan 2.6,Alibaba Cloud,"Model Studio API / self-hosted GPU",110,2.75,yes,2025-08-18,2026-12-10,https://www.alibabacloud.com/help/en/model-studio/
+Seedance 1.5 Pro,ByteDance Seed,"Volcengine / BytePlus API",150,3.75,yes,2025-12-01,2026-12-10,https://seed.bytedance.com/
